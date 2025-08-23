@@ -2,16 +2,19 @@
 
 ## Informações Gerais
 
-Nome:
-Matricula:
+Nome: Manuel Calebe da Silva Ribeiro
+Matricula: 837727
 
 ## Tela de inspeção com navegador
 
-`<Coloque aqui o print da tela de inspeção do seu navegador>`
+<img width="1913" height="1018" alt="print da ferramenta de desenvolvedor" src="https://github.com/user-attachments/assets/35191df2-63c7-4b18-82c5-b521c729cbdf" />
+
 
 ## Tela de projeto no Replit
 
-`<Coloque aqui o print da tela do projeto no Replit>`
+<img width="1910" height="870" alt="TeladoReplit" src="https://github.com/user-attachments/assets/eacd48af-a574-4453-8317-fc382b07dc59" />
+
+
 
 
 ## Orientações sobre Linguagem MarkDown
