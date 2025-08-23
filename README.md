@@ -4,16 +4,15 @@
 
 ## Informações Gerais
 
-Nome:
-Matricula:
+Nome: Manuel Calebe da Silva Ribeiro
+Matricula: 837727
 
 ## Tela de inspeção com navegador
-
-`<Coloque aqui o print da tela de inspeção do seu navegador>`
+![alt text](<images/print da ferramenta de desenvolvedor.png>)
 
 ## Tela de projeto no Replit
 
-`<Coloque aqui o print da tela do projeto no Replit>`
+![`<Coloque aqui o print da tela do projeto no Replit>`](images/TeladoReplit.png)
 
 
 ## Orientações sobre Linguagem MarkDown
@@ -23,3 +22,6 @@ Acesse e leia o [tutorial do GitHub com a sintaxe básica para escrita de texto 
 Veja aqui o exemplo de como colocar uma imagem nos locais acima. 
 
 ![Brasão PUC Minas](images/brasao_puc.png)
+
+
+[def]: image.png
